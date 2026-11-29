@@ -16,6 +16,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Pollinations.AI](https://pollinations.ai/) - Free, no-signup text, image, and audio generation APIs with no API keys required
 - [StarryAI](https://www.starryai.com/)
 - [NightCafe](https://creator.nightcafe.studio/)
+- [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating and combining images, text, and short videos
 
 ---
 
