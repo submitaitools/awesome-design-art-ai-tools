@@ -17,6 +17,8 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [StarryAI](https://www.starryai.com/)
 - [NightCafe](https://creator.nightcafe.studio/)
 
+- [Kling AI](https://kling.ai/)
+
 ---
 
 ## 🌐 2. [AI Website Designer](https://submitaitools.org/category/best-ai-website-designer-tools)
@@ -52,6 +54,8 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Looka](https://looka.com/)
 - [Khroma](http://khroma.co/)
 - [Canva AI](https://www.canva.com/)
+
+- [Kling AI](https://kling.ai/)
 
 ---
 
